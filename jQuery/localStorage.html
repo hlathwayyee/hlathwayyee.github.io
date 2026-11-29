@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    #myTable {
+      border: 1px solid black;
+      margin-top: 100px;
+    }
+
+    #myTable th,
+    #myTable td {
+      border: 1px solid black;
+    }
+  </style>
+</head>
+
+<body>
+  Name:: <input type="text" name="" id="name">
+  Age:: <input type="text" name="" id="age"><br>
+
+  <button id="setData">setData</button>
+  <button id="getData">getData</button><br>
+
+  <table cellspacing="0" cellpadding="25" id="myTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+      </tr>
+    </thead>
+    <tbody>
+
+    </tbody>
+  </table>
+
+  <script src="jquery-4.1.0.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $("#setData").click(function(){
+        let name = $("#name").val();
+        let age = $("#age").val();
+
+        console.log(name,age);
+
+        let user = {
+          userName : name,
+          userAge : age
+        }
+
+        console.log(user);
+
+        //JSON (JavaScript Object Notation)
+        let userString = JSON.stringify(user);
+        console.log(userString);
+
+        localStorage.setItem("userLists",userString);
+      })
+
+      $("#getData").click(function(){
+        let userString = localStorage.getItem("userLists");
+        console.log("getData "+userString);
+
+        if(userString){
+          let userObj = JSON.parse(userString);
+          console.log("userObj "+userObj);
+          console.log(userObj.userName);
+
+          let data = `<tr>
+            <td> ${userObj.userName} </td>
+            <td> ${userObj.userAge} </td>
+            </tr>`;
+
+            $("tbody").html(data);
+        }
+      })
+
+
+
+
+    })
+  </script>
+</body>
+
+</html>

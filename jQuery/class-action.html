@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    .trip{
+      background-color: aqua;
+      color: brown;
+    }
+  </style>
+</head>
+<body>
+  <p class="desire">I want to go to Thailand.</p>
+  <button id="addClass">Add Class</button>
+  <button id="removeClass">Remove Class</button>
+  <button id="toggleClass">Toggle Class</button>
+
+
+  <script src="jquery-4.1.0.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $("#addClass").click(function(){
+        $(".desire").addClass("trip");
+      })
+
+
+      $("#removeClass").click(function(){
+        $(".desire").removeClass("trip");
+      })
+
+      $("#toggleClass").click(function(){
+        $(".desire").toggleClass("trip");
+      })
+    })
+  </script>
+</body>
+</html>

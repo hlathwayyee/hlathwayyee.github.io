@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel natus sapiente harum, illo corporis architecto maiores facilis velit. Quisquam perspiciatis cum eius esse natus, alias consequatur! A id quasi, cum eligendi voluptatibus aliquid earum, qui perspiciatis sint atque cumque. Voluptates, ea veniam delectus tempora numquam voluptatum assumenda! Nobis nesciunt quisquam libero temporibus illum quo nihil expedita, dicta doloribus tempore voluptate debitis doloremque porro ex pariatur enim ipsum blanditiis autem veniam! Possimus incidunt, impedit modi error iusto consequatur quo minima numquam quaerat facilis similique illo iste fugiat dolor quidem nam doloremque et omnis, nemo minus voluptate. Molestias incidunt atque corrupti quia?</p>
+
+  <button id="hide">Hide</button>
+  <button id="show">Show</button>
+  <button id="toggle">Toggle</button>
+
+  <button id="fade-out">Fade Out</button>
+  <button id="fade-in">Fade In</button>
+  <button id="fade-toggle">Fade Toggle</button>
+  <button id="fade-to">Fade To</button>
+
+
+
+  <script src="jquery-4.1.0.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $('#hide').click(function(){
+        $('p').hide(2000);
+      })
+
+      $('#show').click(function(){
+        $('p').show();  //$('p').show('slow');
+      })
+
+      $('#toggle').click(function(){
+        $('p').toggle();
+      })
+
+      $('#fade-out').click(function(){
+        $('p').fadeOut();
+      })
+
+      $('#fade-in').click(function(){
+        $('p').fadeIn();
+      })
+
+      $('#fade-toggle').click(function(){
+        $('p').fadeToggle(3000);
+      })
+
+      $('#fade-to').click(function(){
+        $('p').fadeTo(2000,0.1);
+      })
+
+
+    })
+  </script>
+</body>
+</html>

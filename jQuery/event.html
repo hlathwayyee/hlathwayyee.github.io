@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p id="myId">Welcome to Event Handling Lecture.</p>
+  <input type="text" id="name">
+
+
+  <script src="jquery-4.1.0.min.js"></script>
+
+  <script>
+    $(document).ready(function(){
+
+      $("#myId").mouseover(function(){
+        $(this).css({
+          "background-color":"green",
+          "max-width":"500px",
+          "text-align":"center"
+        })
+      })
+
+      $("#myId").mouseout(function(){
+        $(this).css({
+          "background-color":"white",
+          "text-align":"left"
+        })
+      })
+    })
+
+    $("#name").focus(function(){
+      $(this).css({
+        "background-color":"red"
+      })
+    })
+
+
+    $("#name").blur(function(){
+      $(this).css({
+        "background-color":"white",
+        "color":"black"
+      })
+    })
+  </script>
+</body>
+</html>

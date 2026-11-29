@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p class="day">Today is Saturaday.</p>
+  <button id="btn-day">Click</button>
+
+
+  <script src="jquery-4.1.0.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $("#btn-day").click(function(){
+        $(".day").css({
+          "background-color":"green",
+          "color":"black",
+          "width":"200px"
+        })
+      })
+    })
+  </script>
+</body>
+</html>

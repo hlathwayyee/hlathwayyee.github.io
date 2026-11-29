@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>array Revision</title>
+</head>
+<body>
+  <script>
+      //push (add to array (last index room))
+      let stuArray = ["Tun Tun","Aye Aye"];
+      document.write(stuArray);
+      stuArray.push("Mg Mg");
+
+      document.write("<br>"+stuArray);
+
+      //pop (delet last index room of array)
+      stuArray.pop();
+      document.write("<br>"+stuArray);
+
+      //unshift (add to array (first index room))
+      stuArray.unshift("Mya Mya");
+      document.write("<br>" + stuArray);
+
+      //shift ( delete first index room of array)
+      stuArray.shift();
+      document.write("<br>" + stuArray);
+
+      //array sorting sort()method
+      const fruits = ['banana', 'apple', 'cherry'];
+      fruits.sort();
+      // document.write("<br>fruits is "+fruits);
+
+      document.write("<br> toSorted is "+ fruits.toSorted());
+
+
+      document.write("<br> reversed is "+fruits.reverse());
+
+
+      //array concat()method
+      let A1 = [1,2,3];
+      let A2 = [5,6,7];
+      let A3 = A1.concat(" ",[10,11],A2);
+
+      document.write("<br> Array Concat is "+A3);
+
+      //array concat used by ...
+      let A4 = [...A1,...A2,...A3];
+      document.write("<br> A2 array is "+A4);
+
+  </script>
+
+</body>
+</html>

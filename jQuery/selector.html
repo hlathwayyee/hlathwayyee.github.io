@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>jQuery is easy.</h1>
+  <button id="clickButton">Click</button>
+
+  <p class="pId">This is p Id.</p>
+  <p class="pSelector">This is p Selector.</p>
+  <p class="pClass">This is p Class1.</p>
+  <p class="pClass">This is p Class2.</p>
+
+
+  <script src="jquery-4.1.0.min.js"></script>
+  <script>
+    $(document).ready(function(){
+
+      $("#clickButton").click(function(){
+        $('p').hide(function(){
+          alert("p elements hided");
+        });
+      })
+
+      $(".pId").click(function(){
+        $('.pClass').hide();
+      })
+
+      $(".pSelector").click(function(){
+        $(this).hide();
+      })
+
+    })
+  </script>
+</body>
+</html>

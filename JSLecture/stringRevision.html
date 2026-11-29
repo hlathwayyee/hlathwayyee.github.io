@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h3>String Revision</h3>
+  <script>
+    
+    let firstName = "Aye Aye";
+    let lastName = "Myint";
+
+    let fullName = firstName + " " + lastName;
+    document.write(fullName);
+
+    let num1 = 1;
+    let num2 = 2;
+
+    let num = num1 + num2;
+    document.write("<br>num is "+num);
+    document.write(typeof(num)+ "<br>");
+
+    let numS1 = "1";
+    let numS2 = "2";
+    let numSTotal = numS1 + numS2;
+    document.write("numSTotal is "+numSTotal + "<br>");
+    document.write(typeof(numSTotal));
+
+    //concat for String Data
+    let a = "Tokyo";
+    let b = "Japan";
+
+    let country1 = a+b;
+    let country2 = a.concat(b);
+    let country3 = `${a}${b}`;
+
+    document.write("<br>country1 is "+country1+"<br>");
+
+    document.write("country2 is"+" "+country2+"<br>");
+
+    document.write('country3 is'+ country3);
+
+    document.write(`<br>country3 is `+ country3);
+
+    document.write(`COUNTRY3 is ${country3}`);
+
+    document.write("<br>COUNTRY2 is " + country2);
+
+    //trim() method
+    let position = "eng ineer";
+    document.write("<br><br>Position is an "+position);
+
+      // document.write("<br>Position is TrimStart "+position.trimStart());
+      document.write("<br>Position is TrimEnd " + position.trimEnd());
+
+
+      document.write("<br>UpperCase = "+position.toUpperCase());
+
+      document.write("<br>LowerCase = "+position.toLocaleLowerCase());
+
+      document.write("<br> lower case = "+"ABC".toLowerCase());
+
+      document.write("<br>Search 'en' = "+position.search("e"));
+
+      document.write("<br> Position Length is ="+position.length);
+
+      document.write("<br> i IndexOf is = "+position.indexOf('i'));
+
+      document.write("<br> i IndexOf is = "+position.indexOf('i',6));
+
+      document.write("<br>i search = "+position.search('i'));
+
+
+      let fruits = ["apple","banana","orange"];
+      document.write("<br>apple index is = "+fruits.indexOf("orange"));
+      document.write("<br> position lastIndexOf = "+ position.lastIndexOf("g"));
+
+
+      let Frus = "orange banana orange";
+      document.write("<br> replace orange is "+Frus.replace("apple banana orange","orange"));
+
+      document.write("<br> regEx g is used "+ Frus.replace(/orange/gi,"grape"));
+
+      document.write("<br> replaceAll is "+Frus.replaceAll("orange","gra"));
+
+      // let NUM = prompt("Enter a number.");
+      document.write("<br>This is "+ NUM+".");
+
+
+      document.write(alert("Did you confirm?"));
+
+
+
+
+
+      // let input = "  ";
+      // if(input.trim() == ""){
+      //   document.write("空文字が入っていません。")
+      // }else{
+      //   document.write("空文字が入っています。")
+      // }
+
+
+
+
+  </script>
+</body>
+</html>

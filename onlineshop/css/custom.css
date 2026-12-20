@@ -1,3 +1,49 @@
 * {
   font-family: "Oswald";
 }
+
+
+/* start service */
+.service-icon{
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+}
+
+.service_card:hover{
+  transform: translateY(-5px);
+  transition-duration:.3s ;
+  cursor: pointer;
+}
+
+
+/* start promotion */
+.title_underline{
+  width: 80px;
+  height: 10px;
+  border-color: #ff3137;
+  margin:10px auto;
+}
+
+.btn_fav{
+  width: 40px;
+  height: 40px;
+}
+/*end promotion */
+
+
+/*  */
+.left_underline{
+  width: 80px;
+  height:4px ;
+}
+
+.category_img{
+  filter: brightness(60%);
+}
+
+.category_img:hover{
+  transform:scale(1.1);
+  transition-duration:.3s ;
+  filter:brightness(100%);
+}

@@ -1,0 +1,109 @@
+/* navbar start */
+.navbar {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.navbar-brand {
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 250px;
+}
+
+.drawer .nav-link {
+  line-height: 1.5;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.drawer-header {
+  padding-bottom: 0px;
+}
+
+.drawer-body {
+  padding-top: 0px;
+}
+
+.drawer-title{
+  font-size: large;
+}
+/* navbar end */
+
+/* banner start */
+.carousel-inner{
+  height: 75vh;
+}
+
+.carousel-item{
+  height: 100%;
+}
+
+.banner_img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.custom_indicator{
+  top: 94%;
+  left: 50%;
+}
+
+.banner_sale1,.banner_sale2,.banner_sale3{
+  top: 15%;
+  left: 10%;
+}
+
+.newyear_sale,.member_sale,.free_shipping{
+  color: red;
+}
+/* banner end */
+
+/* browse by material start */
+.yarn,.course,footer{
+  margin-top: 70px;
+}
+
+.yarn h3,.course h3{
+  color: rgb(122 0 0);
+}
+
+.title_underline{
+  width: 250px;
+  margin-left: 7px;
+  color: rgb(122 0 0);
+}
+
+.title_underline_course{
+  width: 170px;
+  margin-left: 7px;
+  color: rgb(122 0 0);
+}
+/* browse by material end */
+
+/* footer start */
+.footer{
+  background-color: rgb(231, 231, 231);
+  height: 250px;
+}
+
+.footer_logo{
+  width: 70px;
+  height: 70px;
+}
+
+.footer_item{
+  text-decoration: none;
+  color: black;
+}
+
+.footer_item:hover{
+  text-decoration: underline;
+}
+
+.footer_underline{
+  margin-top: 40px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+/* footer end */

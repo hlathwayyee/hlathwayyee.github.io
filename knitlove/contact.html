@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/logo2.png">
+  <title>knitlove</title>
+
+  <!-- css link -->
+  <link rel="stylesheet" href="css/custom.css">
+
+  <!-- bootstrap CDN Link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+    crossorigin="anonymous"></script>
+
+  <!-- fontsawesome CDN link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body data-bs-theme="light">
+  <!-- navbar start -->
+  <nav class="navbar md:navbar-expand bg-white fg-2 shadow mb-0">
+    <div class="container-fluid align-items-center gap-3">
+      <a class="navbar-brand" href="#">
+        <img src="images/logo1.png" alt="" style="height: 70px;">
+      </a>
+
+      <button class="btn-icon navbar-toggler ms-auto" type="button" data-bs-toggle="drawer"
+        data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+
+      <dialog class="drawer drawer-end flex-grow-1 m-0" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
+        <div class="drawer-header mb-0 pb-0">
+          <h5 class="drawer-title" id="navbarNavMenuLabel">KnitLove</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body d-flex justify-content-center mt-0 pt-0">
+          <ul class="navbar-nav gap-2 md:gap-4 nav_menu">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                Yarn
+              </button>
+              <div class="menu">
+                <a class="menu-item" href="#">Cotton</a>
+                <a class="menu-item" href="#">Wool</a>
+                <a class="menu-item" href="#">linen</a>
+                <a class="menu-item" href="#">Mohair</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Needles</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="nav-item">
+            <a href="login.html" class="nav-link"><i class="fa-solid fa-user"></i></a>
+          </div>
+          <div class="nav-item">
+            <a href="shopping_cart.html" class="nav-link position-relative  fs-1">
+              <i class="fa-solid fa-cart-shopping"><span
+                  class="badge theme-secondary rounded position-absolute top-0 start-100 translate-middle"
+                  style="font-size: 0.65rem;">0</span></i>
+            </a>
+          </div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+  <!-- navbar end -->
+
+   <!-- contact start -->
+   <div class="contact_title">
+    <h2 align="center">KNITLOVE</h2>
+    <p align="center">yarn shop</p>
+    <hr align="center">
+  </div>
+  <div align="center">
+    <i class="fa-brands fa-square-facebook fa-xl"></i>
+    <i class="fa-brands fa-square-youtube fa-xl"></i>
+    <i class="fa-brands fa-tiktok fa-xl"></i>
+    <i class="fa-brands fa-square-instagram fa-xl"></i>
+  </div>
+  <div class="location" align="center">
+    <p>Tel:090-0000-2222</p>
+    <p>Tel:03-1203-125</p>
+    <p>Email:kinthouse@gmail.com</p>
+    <p>Location:ChanMyaTharSi,Mandalay,Myanmar</p>
+    <iframe class="map" align="center" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d35962.66882777345!2d139.71951369999996!3d35.584510699999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sja!2sjp!4v1794835027004!5m2!1sja!2sjp" width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+  <!-- contact end -->
+
+  <!-- form start -->
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="contactUs">
+          <h2 align="center">Contact Us</h2>
+          <p align="center">Please feel free to send us your feedback, reserve out-of-stock items, or make inquiries using the form below.</p>
+        </div>
+      
+        <form action="" class="formContact">
+          <div class="form-row">
+            <label>Name:</label>
+            <input type="text" class="questionForm">
+          </div>
+        
+          <div class="form-row">
+            <label>Email:</label>
+            <input type="text" class="questionForm">
+          </div>
+        
+          <div class="form-row">
+            <label>Question Title:</label>
+            <input type="text" class="questionForm">
+          </div>
+        
+          <div class="form-row">
+            <label>Details:</label>
+            <textarea class="questionForm"></textarea>
+          </div>
+        
+          <div class="form-row form-submit">
+            <input type="submit" class="questionForm questionButton" value="Send">
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <!-- form end -->
+
+
+  <!-- footer start -->
+  <footer class="footer">
+    <div class="container-fluid">
+      <div>
+        <p class="text-center pt-5">knitlove.com</p>
+        <div class="text-center">
+          <a href="" class="me-5 footer_item">About Us</a>
+          <a href="" class="me-5 footer_item">Contact Us</a>
+          <a href="" class="me-5 footer_item">Policy</a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border border-light-subtle footer_underline">
+
+    <div class="text-center pt-5">
+      <a href=""><i class="fa-brands fa-lg fa-facebook-f me-5"></i></a>
+      <a href=""><i class="fa-brands fa-lg fa-square-youtube me-5"></i></a>
+      <a href=""><i class="fa-brands fa-lg fa-square-instagram me-5"></i></a>
+      <a href=""><i class="fa-brands fa-lg fa-tiktok me-5"></i></a>
+    </div>
+    <p class="text-center fg-4 mt-5">&copy;2026 by knitlove</p>
+  </footer>
+  <!-- footer start -->
+</body>
+</html>
